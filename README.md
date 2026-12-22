@@ -4,7 +4,7 @@ One static file, `index.html` (Thai, mobile first). No build step and no depende
 
 **Live:** https://investic-academy.github.io/season-pass/
 
-**Status: draft.** Pink dashed boxes and the banner at the top mark missing information. Do not share the link with customers until they are gone.
+**Status:** ready to share. A pink banner appears at the top only if a link in `CONFIG` is missing.
 
 ## Update the page
 Edit the `CONFIG` block near the end of `index.html`, then commit to `main`. GitHub Pages redeploys by itself.
@@ -13,18 +13,10 @@ Edit the `CONFIG` block near the end of `index.html`, then commit to `main`. Git
 |---|---|---|
 | `inbox` | Facebook page chat, set. All sign-up buttons open it, and the admin replies with the Google Form link | placeholder, buttons do nothing |
 | `discord` | Discord invite link, set | placeholder, button does nothing |
-| `seatsPremium`, `seatsVip` | Real early bird seats left, `'20'` to `'0'`. Update after every sale | placeholder |
-| `webOpen` | Date the season system opens | placeholder |
-| `replayUntil`, `replayFree` | Replay rights for Premium / Free | placeholder |
-| `extraCost` | Sentence about AI plan and VPS cost | placeholder |
+| `webOpen` | Date the season system opens | shows "ม.ค. 2027 วันเปิดจะแจ้งทางอีเมล" |
 | `liveTime`, `batchB`, `batchC`, `batchD` | Live time, course batch dates | shows "จะแจ้งอีกครั้ง" |
 
-Early bird prices switch to regular prices at 00:00 on 1 Jan 2027 (Thai time), or per pack as soon as its seats value is `'0'`. The Google Form has its own prices and must be changed separately.
-
-## Before launch
-1. Fill `CONFIG` until the draft banner disappears.
-2. Delete the `<meta name="robots" content="noindex">` line.
-3. Test the sign-up and Discord buttons on a phone.
+Early bird prices switch to regular prices by themselves at 00:00 on 1 Jan 2027 (Thai time). The Google Form has its own prices and must be changed separately.
 
 ## Rules
 - Prices, dates and rewards come from the Season 1 offer kept by the Investic team. Ask before changing any of them here.
