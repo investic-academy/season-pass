@@ -11,8 +11,8 @@ Edit the `CONFIG` block near the end of `index.html`, then commit to `main`. Git
 
 | Key | What to put | If blank |
 |---|---|---|
-| `form` | Google Form link (all sign-up buttons) | placeholder, buttons do nothing |
-| `discord` | Discord invite link | placeholder, button does nothing |
+| `inbox` | Facebook page chat, set. All sign-up buttons open it, and the admin replies with the Google Form link | placeholder, buttons do nothing |
+| `discord` | Discord invite link, set | placeholder, button does nothing |
 | `seatsPremium`, `seatsVip` | Real early bird seats left, `'20'` to `'0'`. Update after every sale | placeholder |
 | `webOpen` | Date the season system opens | placeholder |
 | `replayUntil`, `replayFree` | Replay rights for Premium / Free | placeholder |
@@ -28,7 +28,7 @@ Early bird prices switch to regular prices at 00:00 on 1 Jan 2027 (Thai time), o
 
 ## Rules
 - Prices, dates and rewards come from the Season 1 offer kept by the Investic team. Ask before changing any of them here.
-- Payment is bank transfer through the Google Form. The page collects no personal or payment data.
+- Payment is bank transfer through a Google Form that the admin sends by Facebook inbox. The page collects no personal or payment data.
 - This repository is public: never commit bank details, customer data or keys.
 
 ## Custom domain (optional)
